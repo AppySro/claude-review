@@ -1,5 +1,5 @@
 # Central, reusable Claude review for the repositories of AppySro.
-# Livappy and Jobappy are separate businesses with their own copies.
+# Livappy, Jobappy and MASPO are separate businesses with their own copies.
 #
 # Each repository calls this file with a short stub workflow. Change the
 # review here once and every repository uses the new version on its next PR.

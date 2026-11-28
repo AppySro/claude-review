@@ -1,8 +1,8 @@
 # claude-review
 
-Central, independent AI code review for the repositories of **AppySro** (appysk, signaldesk, appybuddy, MASPO-OS, maspo-web, and future Appy projects).
+Central, independent AI code review for the repositories of **AppySro** (appysk, signaldesk, appybuddy, and future Appy projects).
 
-Livappy and Jobappy are separate businesses and keep their own copy of this review; they do not call this repository (owner decision, 27. 11. 2026).
+Livappy, Jobappy and MASPO are separate businesses and keep their own copy of this review; they do not call this repository (owner decisions, 27.–28. 11. 2026).
 
 **Rule (owner decision, 19. 11. 2026):** a PR written with AI is reviewed by a *different* AI session. The reviewer sees only the diff and the repository, never the author's reasoning (no PR description, comments or commit messages). It posts inline comments and one `## Claude review` summary. It cannot approve, merge or push. The human answers the business questions in the PR and merges.
 
